@@ -218,7 +218,7 @@
       <div class="title">
         <div class="eyebrow">Cuentas a pagar</div>
         <h1>Tablero de Pagos a Proveedores</h1>
-        <div class="sub">Una factura pasa a <b>vencida</b> al superar el plazo de su proveedor (por defecto 30 días · Alumanta 10 · Building Trust 20). Las deudas con más de <b>120 días</b> se descartan.</div>
+        <div class="sub">Una factura pasa a <b>vencida</b> al superar el plazo de su proveedor (por defecto 30 días · Alumanta 10 · Building Trust 20 · Saint-Gobain 37). Las deudas con más de <b>120 días</b> se descartan.</div>
       </div>
     </div>
     <div style="display:flex;flex-direction:column;align-items:flex-end;gap:4px">
@@ -269,7 +269,10 @@ const terms = {
   'ALUMANTA': 10,
   'BUILDING TRUST': 20,
   'PINTURAS SAN AGUSTIN S.R.L.': 20,
-  'SIKA': 20
+  'SIKA': 20,
+  'SAINT-GOBAIN ARGENTINA SA': 37,    // Weber
+  'SAINT-GOBAIN ARGENTINA S.A': 37,   // Megaflex
+  'SAINT-GOBAIN PLACO S.A': 37        // Placo
 };  // plazos especiales por proveedor
 const KEEP_MAX_DIAS = 120;                // se descarta todo lo que supere estos días de antigüedad
 const ALERTA_SEMANA = 80000000;           // alerta cuando una semana supera este monto a pagar
